@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>火锅彩蛋</title>
+  <link rel="stylesheet" href="hotpot.css?v=9">
+</head>
+<body>
+  <div id="hp">
+    <img id="hp-bg" src="bg.jpg?v=9" alt="">
+    <img id="hp-cg" alt="">
+    <img id="hp-sprite" src="load_scarf.png?v=9" alt="Load">
+
+    <div id="hp-topbar">
+      <button type="button" id="hp-back">← 返回主页</button>
+      <button type="button" id="hp-auto">自动</button>
+    </div>
+
+    <div id="hp-dialog">
+      <div id="hp-name"></div>
+      <div id="hp-text"></div>
+      <div id="hp-advance">▼</div>
+    </div>
+
+    <div id="hp-title" class="hp-overlay open">
+      <div class="hp-title-card">
+        <div class="hp-kicker">《空盒子》冬至限定 · 彩蛋</div>
+        <div class="hp-title">火锅彩蛋</div>
+        <div class="hp-sub">只给你开的小灶</div>
+        <div class="hp-buttons">
+          <button type="button" id="hp-start">开始</button>
+          <button type="button" id="hp-title-back">返回主页</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="hp-end" class="hp-overlay">
+      <div class="hp-end-card">
+        <div class="hp-end-mark">—— 火锅彩蛋结束 ——</div>
+        <div class="hp-end-sub">只给你开的小灶</div>
+        <div class="hp-buttons">
+          <button type="button" id="hp-replay">再看一次</button>
+          <button type="button" id="hp-end-back">返回主页</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="hotpot.js?v=9"></script>
+</body>
+</html>

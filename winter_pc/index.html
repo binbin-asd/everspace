@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#050308">
+  <title>冬至限定篇</title>
+  <link rel="stylesheet" href="winter.css?v=9">
+</head>
+<body>
+  <div id="wp">
+    <div id="wp-pagebg"></div>
+    <div id="wp-hint">建议横屏游玩，原画面更完整</div>
+    <div id="wp-topbar">
+      <button type="button" id="wp-back">← 返回主页</button>
+      <button type="button" id="wp-auto">自动</button>
+    </div>
+
+    <div id="wp-stage-wrap">
+      <div id="wp-stage">
+        <img id="wp-bg" alt="">
+        <div id="wp-fit"><img id="wp-fit-img" alt=""></div>
+        <div id="wp-sprites"></div>
+        <div id="wp-item"></div>
+        <div id="wp-snow"></div>
+      </div>
+    </div>
+
+    <div id="wp-dialog">
+      <div id="wp-name"></div>
+      <div id="wp-text"></div>
+      <div id="wp-advance">▼</div>
+    </div>
+
+    <div id="wp-choices"></div>
+
+    <div id="wp-title" class="wp-overlay">
+      <img class="wp-title-char" src="assets/winter/portrait_load_noscarf.png?v=9" alt="">
+      <div class="wp-title-card">
+        <div class="wp-title-label">《空盒子》</div>
+        <div class="wp-title-main">冬至限定篇</div>
+        <div class="wp-title-sub">Load 专属剧情 · 下一场雪</div>
+        <div class="wp-title-text">一个看似普通、对彼此都很重要的冬至。</div>
+        <div class="wp-title-text">活动进度随存档保存；已解锁 CG 记入冬至限定相册。</div>
+        <div class="wp-title-text">全程不读取现实日期或现实时间。</div>
+        <div class="wp-title-actions">
+          <button type="button" id="wp-title-start">开始演出</button>
+          <button type="button" id="wp-title-cancel">先不开始</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="wp-hub" class="wp-overlay"></div>
+    <div id="wp-album" class="wp-overlay"></div>
+    <div id="wp-cgpop" class="wp-overlay"></div>
+    <div id="wp-diag-overlay" class="wp-overlay"></div>
+  </div>
+
+  <script src="story.js?v=9"></script>
+  <script src="winter.js?v=9"></script>
+</body>
+</html>
